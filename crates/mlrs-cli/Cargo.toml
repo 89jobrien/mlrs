@@ -21,7 +21,7 @@ tracing-subscriber.workspace = true
 clap = { version = "4", features = ["derive"] }
 clap_complete = "4"
 clap_complete_nushell = "4"
-reedline = "0.47"
+reedline = "0.53"
 nu-ansi-term = "0.50"
 slash-core = "0.1.0"
 slash-lang = "0.1.0"
